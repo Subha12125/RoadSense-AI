@@ -59,4 +59,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Set `POTHOLE_MODEL_PATH` or edit the path in the sidebar to point to a custom `.pt` model if stored elsewhere.
+Set `POTHOLE_MODEL_PATH` or edit the weights path on the **About Project** page to point to a custom `.pt` model if stored elsewhere.
+
+## Team Members
+
+- Priyam Kr Mishra
+- Subhabrata Paul
+- Aryan Singh
+- Priyangshu Saha
