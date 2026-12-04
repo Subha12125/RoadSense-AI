@@ -1,0 +1,33 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite database & generated outputs
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+outputs/*
+!outputs/.gitkeep
+!data/.gitkeep
+
+# Environment & secrets
+.env
+.env.*
+*.secret
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
